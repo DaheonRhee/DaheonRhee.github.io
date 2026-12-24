@@ -7,6 +7,19 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year master’s student in department of political science at Yonsei University specializing in International Relations and International Political Economy with quantitative political analysis and text-as-data methods. My research explores the application of AI and computational methodologies, including LLMs, GNNs, and NLP, to questions in political science. Building on an undergraduate double-major in Economics, I have developed a foundation in microeconomics, macroeconomics, and econometrics, enabling me to systematically analyze international political and economic phenomena.
+I am a master's student in the Department of Political Science at Yonsei University, specializing in International Relations and International Political Economy, with a methodological focus on quantitative political analysis and text-as-data approaches.
 
-Substantively, I am interested in international security, great power politics, trade and finance, corporate lobbying, and African politics. I seek to integrate theoretical insights from IR and IPE with advanced computational tools to study political behavior and international economic relations at scale.
+My research interests lie in great power politics, geoeconomics, the weaponization of interdependence, and the monetary and financial foundations of U.S. power.
+
+Building on my undergraduate double major in Economics, I have developed a strong foundation in game theory and econometrics, which enables me to systematically analyze phenomena in international political economy.
+
+## Research Interests
+
+**International Political Economy**  
+Geoeconomics; Economic Coercion; Weaponized Interdependence; Dollar Hegemony and Financial Statecraft
+
+**International Relations Theory**  
+Great Power Politics; Great Power Status; Alliance Politics
+
+**Current Projects**  
+(1) Why a declining hegemon coerces its allies rather than non-allies, with a formal model of target selection as the U.S.-China power gap narrows. (2) Measuring great power status from text using LLMs. (3) How stablecoins shape the formation and effects of U.S. financial policy.
